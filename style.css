@@ -64,5 +64,25 @@ main{
     justify-content: space-evenly;
     background-color: rgb(231, 100, 39);
     border: 2px black solid;
-    border-bottom: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+#termekek{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    .termek{
+        img{
+            width: 400px;
+            height: 300px;
+            justify-content: center;
+        }
+        gap: 20px;
+    }
+}
+@media(max-width: 1250px){
+    grid-template-columns: repeat(2, 1fr);
+}
+@media(max-width: 850px){
+    grid-template-columns: 1fr;
 }
