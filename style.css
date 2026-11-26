@@ -64,4 +64,5 @@ main{
     justify-content: space-evenly;
     background-color: rgb(231, 100, 39);
     border: 2px black solid;
+    border-bottom: 20px;
 }
