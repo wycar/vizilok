@@ -70,6 +70,7 @@ main{
 #termekek{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    margin: 20px;
 
     .termek{
         img{
