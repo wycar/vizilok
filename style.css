@@ -57,7 +57,7 @@ a:hover {
     color: rgb(233, 46, 46);
 }
 main{
-    margin: 0px 20px;
+    margin: 20px;
     padding: 0px;
     margin-top: 10px;
     display: flex;
@@ -70,7 +70,6 @@ main{
 #termekek{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    margin: 20px;
 
     .termek{
         img{
