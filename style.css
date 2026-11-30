@@ -75,6 +75,8 @@ main{
     
 
     .termek{
+        text-align: center;
+        padding-bottom: 10px;
         img{
             width: 400px;
             height: 300px;
