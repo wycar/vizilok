@@ -36,7 +36,6 @@ header {
     padding: 10px 20px;
     height: 80px;
     box-sizing: border-box;
-    
 
     nav {
         ul {
@@ -56,43 +55,46 @@ header {
 a:hover {
     color: rgb(233, 46, 46);
 }
-main{
+
+main {
     margin: 20px;
-    padding: 0px;
-    margin-top: 10px;
     display: flex;
     justify-content: space-evenly;
     background-color: rgb(231, 100, 39);
     border: 2px black solid;
     overflow: hidden;
-    margin-bottom: 20px;
+    align-items: center;
+    height: 450px;
 }
-#termekek{
+
+#termekek {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     padding: 20px;
     justify-items: center;
-    
 
-    .termek{
+    .termek {
         text-align: center;
         padding-bottom: 10px;
-        img{
+
+        img {
             width: 400px;
             height: 300px;
             justify-content: center;
         }
+
         gap: 20px;
     }
 }
-@media(max-width: 1250px){
-    #termekek{
+
+@media(max-width: 1250px) {
+    #termekek {
         grid-template-columns: repeat(2, 1fr);
     }
-    
 }
-@media(max-width: 850px){
-    #termekek{
+
+@media(max-width: 850px) {
+    #termekek {
         grid-template-columns: 1fr;
     }
 }
