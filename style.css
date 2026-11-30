@@ -98,3 +98,10 @@ main {
         grid-template-columns: 1fr;
     }
 }
+
+@media(max-width: 650px) {
+    main{
+        flex-direction: column;
+        height: 650px;
+    }
+}
