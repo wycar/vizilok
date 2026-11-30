@@ -1,3 +1,7 @@
+html{
+    scroll-behavior: smooth;
+}
+
 figure {
     width: 100%;
     display: flex;
